@@ -1,0 +1,7 @@
+MON PIANO — fichiers à mettre sur le nouveau compte GitHub
+Fichiers : index.html, app.js, style.css, sw.js, manifest.webmanifest, icon.svg
+1. Créer un dépôt public (ex. MON-PIANO-V1) sur le nouveau compte.
+2. Add file > Upload files : déposer les 6 fichiers à la racine (pas dans un sous-dossier), puis Commit.
+3. Settings > Pages > Source : Deploy from a branch > main / (root) > Save.
+4. Ouvrir https://NOUVEAU-COMPTE.github.io/NOM-DU-DEPOT/ après 1 à 2 minutes.
+Note : la progression est enregistrée dans le navigateur, sur l'adresse du site. Une nouvelle adresse repart de zéro.
