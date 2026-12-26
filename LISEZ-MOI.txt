@@ -1,7 +1,24 @@
-MON PIANO — fichiers à mettre sur le nouveau compte GitHub
-Fichiers : index.html, app.js, style.css, sw.js, manifest.webmanifest, icon.svg
-1. Créer un dépôt public (ex. MON-PIANO-V1) sur le nouveau compte.
-2. Add file > Upload files : déposer les 6 fichiers à la racine (pas dans un sous-dossier), puis Commit.
-3. Settings > Pages > Source : Deploy from a branch > main / (root) > Save.
-4. Ouvrir https://NOUVEAU-COMPTE.github.io/NOM-DU-DEPOT/ après 1 à 2 minutes.
-Note : la progression est enregistrée dans le navigateur, sur l'adresse du site. Une nouvelle adresse repart de zéro.
+MON PIANO — VERSION 7.0
+
+Contenu :
+- index.html : interface de l'application
+- style.css : styles visuels noir ébène, ivoire et or
+- app.js : moteur pédagogique, exercices et bibliothèque harmonique
+- manifest.webmanifest : configuration PWA
+- sw.js : cache hors ligne (version mise à jour)
+- icon.svg, icon-192.png, icon-512.png : icônes
+
+NOUVEAUTÉ — BIBLIOTHÈQUE D'ACCORDS
+- 12 tonalités disponibles (DO à SI, avec équivalents enharmoniques affichés)
+- Mode majeur et mineur naturel
+- Triades diatoniques et accords de septième
+- Sept accords par tonalité, avec degré, qualité et notes affichés
+- Écoute de chaque accord sur le synthétiseur intégré
+
+INSTALLATION / MISE À JOUR
+1. Décompresser l'archive.
+2. Remplacer les fichiers du dépôt GitHub Pages par tous les fichiers de cette version.
+3. Vérifier que les fichiers sont à la racine du dépôt, et non dans un sous-dossier.
+4. Ouvrir l'application en HTTPS et recharger. Le service worker utilise un nouveau cache (mon-piano-v19).
+
+La progression est conservée localement sur l'appareil. Le fonctionnement du microphone dépend du navigateur, de l'autorisation accordée et de l'environnement acoustique.
